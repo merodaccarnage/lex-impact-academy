@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LEX & IMPACT, institution dédiée à la formation, à la recherche, à l'expertise et à la diffusion du savoir.">
+<title>LEX & IMPACT | Institution</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#10243A;
+  --navy2:#1C3851;
+  --gold:#C6A15B;
+  --cream:#F5F3ED;
+  --white:#FFFFFF;
+  --muted:#687786;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--navy);background:var(--cream)}
+a{text-decoration:none;color:inherit}
+header{
+  background:var(--navy);color:white;padding:20px 7%;
+  display:flex;justify-content:space-between;align-items:center;
+  position:sticky;top:0;z-index:10;gap:20px;
+}
+.brand{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:2px}
+.brand span{color:var(--gold)}
+.brand small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:3px;color:#d3dbe2}
+nav{display:flex;gap:23px;align-items:center}
+nav a{font-size:12px;color:#e1e7ec}
+nav a:hover{color:var(--gold)}
+.nav-cta{border:1px solid var(--gold);padding:10px 15px}
+.hero{
+  min-height:610px;background:
+  linear-gradient(90deg,rgba(10,29,47,.96),rgba(10,29,47,.66)),
+  url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color:white;display:flex;align-items:center;padding:90px 9%;
+}
+.hero-content{max-width:800px}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:4px;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif}
+.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.1;margin:25px 0}
+.hero p{font-size:16px;line-height:1.9;color:#d8e0e6;max-width:620px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:35px}
+.btn{display:inline-block;padding:14px 23px;font-size:12px;font-weight:700}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-outline{border:1px solid #d9e0e6;color:white}
+section{padding:90px 8%}
+.section-head{text-align:center;max-width:700px;margin:0 auto 50px}
+.section-head h2{font-size:38px;margin:14px 0}
+.section-head p{color:var(--muted);line-height:1.8}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-image{height:390px;background:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=85') center/cover}
+.about-copy h2{font-size:39px;margin:15px 0}
+.about-copy p{color:var(--muted);line-height:1.9;margin-bottom:16px}
+.pillars{background:var(--navy);color:white}
+.pillars .section-head p{color:#c6d0da}
+.pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pillar{
+  padding:30px 23px;border:1px solid #385069;
+  min-height:230px;transition:.25s;
+}
+.pillar:hover{border-color:var(--gold);transform:translateY(-5px)}
+.pillar .num{color:var(--gold);font-size:12px;letter-spacing:2px}
+.pillar h3{font-size:23px;margin:22px 0 12px}
+.pillar p{font-size:13px;color:#c5d0da;line-height:1.8}
+.pillar a{display:inline-block;color:var(--gold);font-size:12px;margin-top:20px}
+.academy{
+  display:grid;grid-template-columns:1fr 1fr;gap:55px;
+  align-items:center;background:#eae7de;
+}
+.academy h2{font-size:43px;margin:15px 0}
+.academy p{color:var(--muted);line-height:1.9;margin-bottom:24px}
+.academy-image{
+  min-height:380px;
+  background:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=85') center/cover;
+}
+.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.research-card{background:white;padding:35px;border-top:3px solid var(--gold)}
+.research-card h3{font-size:25px;margin:15px 0}
+.research-card p{color:var(--muted);line-height:1.8;font-size:14px}
+.banner{
+  background:var(--navy2);color:white;text-align:center;
+  padding:75px 8%;
+}
+.banner h2{font-size:37px;margin-bottom:18px}
+.banner p{color:#d2dce5;max-width:650px;margin:auto;line-height:1.8}
+.banner .btn{margin-top:27px}
+footer{background:#091827;color:#cbd3db;padding:55px 8% 25px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer h3{color:white;font-size:20px;margin-bottom:15px}
+footer p,footer a{font-size:12px;line-height:2;color:#aebbc7}
+footer .brand{color:white;margin-bottom:15px}
+.copyright{border-top:1px solid #304052;margin-top:40px;padding-top:20px;font-size:11px}
+@media(max-width:850px){
+ nav{gap:12px;flex-wrap:wrap}
+ .pillar-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ header{padding:17px 5%;flex-direction:column}
+ nav{justify-content:center}
+ nav a{font-size:11px}
+ .hero{min-height:550px;padding:65px 7%}
+ section{padding:65px 7%}
+ .about-grid,.academy,.research-grid,.footer-grid{grid-template-columns:1fr}
+ .about-image,.academy-image{min-height:270px}
+ .pillar-grid{grid-template-columns:1fr}
+ .section-head h2,.about-copy h2,.academy h2{font-size:32px}
+ .footer-grid{gap:25px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#accueil" class="brand">
+    LEX <span>&</span> IMPACT
+    <small>INSTITUTION</small>
+  </a>
+  <nav>
+    <a href="#institution">Institution</a>
+    <a href="#poles">Nos pôles</a>
+    <a href="#academy">Academy</a>
+    <a href="#recherche">Recherche</a>
+    <a href="#contact" class="nav-cta">Nous contacter</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <div class="eyebrow">SAVOIR · INNOVATION · IMPACT</div>
+    <h1>Éclairer la cité.<br>Transformer les idées.</h1>
+    <p>
+      LEX & IMPACT est une institution dédiée à la formation,
+      à la recherche, à l'expertise et à la diffusion du savoir.
+      Nous faisons de la connaissance un levier de transformation.
+    </p>
+    <div class="actions">
+      <a href="#institution" class="btn btn-gold">Découvrir l'institution</a>
+      <a href="#poles" class="btn btn-outline">Explorer nos pôles</a>
+    </div>
+  </div>
+</section>
+
+<section id="institution">
+  <div class="about-grid">
+    <div class="about-image"></div>
+    <div class="about-copy">
+      <div class="eyebrow">NOTRE INSTITUTION</div>
+      <h2>Le savoir comme instrument de transformation.</h2>
+      <p>
+        LEX & IMPACT porte une ambition : contribuer à la
+        construction d'une société éclairée par la connaissance,
+        la réflexion critique et l'action.
+      </p>
+      <p>
+        À travers ses différents pôles, l'institution entend
+        rapprocher les savoirs académiques des réalités
+        professionnelles, économiques et sociales.
+      </p>
+      <a href="#poles" class="btn btn-gold">Découvrir notre organisation</a>
+    </div>
+  </div>
+</section>
+
+<section class="pillars" id="poles">
+  <div class="section-head">
+    <div class="eyebrow">NOTRE ORGANISATION</div>
+    <h2>Quatre pôles. Une ambition commune.</h2>
+    <p>Des domaines complémentaires au service de la connaissance,
+    du développement des compétences et de l'impact.</p>
+  </div>
+
+  <div class="pillar-grid">
+    <article class="pillar">
+      <div class="num">01 / FORMATION</div>
+      <h3>Academy</h3>
+      <p>Des formations structurées pour développer les connaissances et les compétences.</p>
+      <a href="#academy">Explorer le pôle →</a>
+    </article>
+
+    <article class="pillar">
+      <div class="num">02 / SCIENCE</div>
+      <h3>Research</h3>
+      <p>La recherche, les études et la production de connaissances nouvelles.</p>
+      <a href="#recherche">Explorer le pôle →</a>
+    </article>
+
+    <article class="pillar">
+      <div class="num">03 / EXPERTISE</div>
+      <h3>Expertise</h3>
+      <p>L'analyse, l'accompagnement et la valorisation des compétences spécialisées.</p>
+      <a href="#contact">En savoir plus →</a>
+    </article>
+
+    <article class="pillar">
+      <div class="num">04 / ÉDITION</div>
+      <h3>Éditions</h3>
+      <p>La publication et la diffusion des travaux et des productions intellectuelles.</p>
+      <a href="#contact">En savoir plus →</a>
+    </article>
+  </div>
+</section>
+
+<section class="academy" id="academy">
+  <div>
+    <div class="eyebrow">PÔLE DE FORMATION</div>
+    <h2>LEX & IMPACT ACADEMY</h2>
+    <p>
+      Un environnement d'apprentissage consacré à la formation
+      continue, au développement intellectuel et à l'acquisition
+      de compétences pratiques.
+    </p>
+    <p>
+      Droit, numérique, entrepreneuriat, méthodologie et
+      autres disciplines : des parcours conçus pour apprendre,
+      comprendre et agir.
+    </p>
+    <a href="academy/" class="btn btn-gold">Accéder à l'Academy</a>
+  </div>
+  <div class="academy-image"></div>
+</section>
+
+<section id="recherche">
+  <div class="section-head">
+    <div class="eyebrow">CONNAISSANCE & PRODUCTION</div>
+    <h2>Penser. Étudier. Publier.</h2>
+    <p>La connaissance ne se limite pas à sa transmission :
+    elle se construit, se questionne et se partage.</p>
+  </div>
+  <div class="research-grid">
+    <article class="research-card">
+      <div class="eyebrow">RESEARCH</div>
+      <h3>La recherche au cœur de notre démarche.</h3>
+      <p>Développer des réflexions, conduire des études et contribuer
+      au débat intellectuel et scientifique.</p>
+    </article>
+    <article class="research-card">
+      <div class="eyebrow">ÉDITIONS</div>
+      <h3>Faire circuler les idées.</h3>
+      <p>Donner une visibilité aux travaux, aux ouvrages et aux
+      productions qui enrichissent la connaissance.</p>
+    </article>
+  </div>
+</section>
+
+<section class="banner" id="contact">
+  <div class="eyebrow">REJOIGNEZ NOTRE DYNAMIQUE</div>
+  <h2>La connaissance prend tout son sens lorsqu'elle produit un impact.</h2>
+  <p>Découvrez notre institution, ses initiatives et ses futurs programmes.</p>
+  <a href="mailto:contact@lexandimpact.org" class="btn btn-gold">Entrer en contact</a>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="brand">LEX <span>&</span> IMPACT</div>
+      <p>Une institution dédiée à la formation, à la recherche,
+      à l'expertise et à la diffusion du savoir.</p>
+    </div>
+    <div>
+      <h3>Institution</h3>
+      <p><a href="#institution">Notre vision</a></p>
+      <p><a href="#poles">Nos pôles</a></p>
+      <p><a href="#recherche">Recherche</a></p>
+    </div>
+    <div>
+      <h3>Formation</h3>
+      <p><a href="#academy">LEX & IMPACT ACADEMY</a></p>
+      <p><a href="#contact">Contact</a></p>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 LEX & IMPACT — Tous droits réservés.
+  </div>
+</footer>
+
+</body>
+</html>
