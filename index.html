@@ -296,6 +296,26 @@ footer .brand{color:white;margin-bottom:15px}
   );
 
   console.log("LEX & IMPACT ACADEMY : Supabase connecté.");
+  (async function testSupabase() {
+  const resultat = await supabaseClient
+    .from('formations')
+    .select('id')
+    .limit(1);
+
+  const message = document.createElement('p');
+
+  if (resultat.error) {
+    message.textContent = "Erreur Supabase : " + resultat.error.message;
+    message.style.color = "red";
+  } else {
+    message.textContent = "Connexion à Supabase réussie !";
+    message.style.color = "green";
+  }
+
+  message.style.padding = "15px";
+  message.style.fontWeight = "bold";
+  document.body.appendChild(message);
+})();
 </script>
 </body>
 </html>
