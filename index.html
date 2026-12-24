@@ -283,6 +283,19 @@ footer .brand{color:white;margin-bottom:15px}
     © 2026 LEX & IMPACT — Tous droits réservés.
   </div>
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+  const SUPABASE_URL = "https://bwgdotrwzcntiijvkvar.supabase.co";
+
+  const SUPABASE_KEY = "sb_publishable_ye33Y2BlZSYJyHmMTPuscQ_RrikCcwi";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  console.log("LEX & IMPACT ACADEMY : Supabase connecté.");
+</script>
 </body>
 </html>
